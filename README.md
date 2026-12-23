@@ -17,7 +17,7 @@ Change one project, and an agent in another wakes up and responds. Plexus does t
 
 <br>
 
-> [!WARNING]
+> [!NOTE]
 > **This is an early build, not a finished tool.** The core works and is tested. The safety layer isn't built yet. [What's missing](#03-status)
 
 <br>
@@ -41,9 +41,15 @@ You need [Rust](https://rustup.rs/) and Python.
 ```bash
 git clone https://github.com/JosephOIbrahim/Plexus.git
 cd Plexus
+python -m venv .venv
+source .venv/bin/activate
 pip install usd-core==26.5 pytest
 python harness/plexus_loop/build_core.py
 ```
+
+<br>
+
+On Windows, the activate line is `.venv\Scripts\activate`.
 
 <br>
 
